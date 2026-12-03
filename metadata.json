@@ -1,0 +1,6 @@
+{
+  "name": "GLOBALTRADE 360",
+  "description": "AI-Enabled International Business Management ERP Simulation for Export-Import Operations",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
